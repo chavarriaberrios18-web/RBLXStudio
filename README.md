@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/icons/rustudio-256.png" width="128" alt="rustudio icon">
+  <img src="assets/icons/rblx.png" width="128" alt="rustudio icon">
 </p>
 
-<h1 align="center">rustudio</h1>
+<h1 align="center">RBLXStudio.</h1>
 
 <p align="center">
   <a href="https://web.rustudio.org"><img src="https://img.shields.io/badge/Web-web.rustudio.org-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
