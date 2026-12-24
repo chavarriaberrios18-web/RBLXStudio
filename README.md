@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icons/images.png" width="128" alt="rustudio icon">
+  <img src="assets/icons/images.png" width="128" alt="RBLXStudio icon">
 </p>
 
 <h1 align="center">RBLXStudio.</h1>
@@ -11,7 +11,7 @@
   <a href="https://ko-fi.com/beebit"><img src="https://img.shields.io/badge/Ko--fi-support%20rustudio-FF5E5B?logo=ko-fi&logoColor=white" alt="Support rustudio on Ko-fi"></a>
 </p>
 
-**A native Linux, Windows, macOS, Android, iOS & Web Roblox Studio, written in Rust.** Open, edit and save
+**For sure, here Is The REDAME from Rustudio.:A native Linux, Windows, macOS, Android, iOS & Web Roblox Studio, written in Rust.** Open, edit and save
 Roblox places, press Play and run them with real Luau, physics, characters
 and GUIs, without Wine.
 
@@ -214,4 +214,4 @@ first launch.
 Licensed under the [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`).
 Forks and derivative works must remain under GPL-3.0, preserve copyright and
 license notices, and clearly state any changes made. Vendored crates in
-`vendor/` keep their own licences.
+`vendor/` keep their own licences, NOT AFFILATED WITH RUSTUDIO AND ROBLOX STUDIO.
