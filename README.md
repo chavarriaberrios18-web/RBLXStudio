@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icons/rblx.png" width="128" alt="rustudio icon">
+  <img src="assets/icons/images.png" width="128" alt="rustudio icon">
 </p>
 
 <h1 align="center">RBLXStudio.</h1>
